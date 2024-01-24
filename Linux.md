@@ -10,11 +10,11 @@
 `cd /sys/devices/system/cpu/cpu{core_number}/cpufreq`
 
 Example:
-<pre><code>
+<code>
 [localhost ~]$ cd /sys/devices/system/cpu/cpu1/cpufreq/
 [localhost cpufreq]$ cat base_frequency 
 1400000
-</code></pre>
+</code>
 
 Example cpufreq defaults
 <pre>
