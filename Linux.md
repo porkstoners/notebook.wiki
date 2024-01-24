@@ -6,10 +6,17 @@
 ### Show only uniq values:  
 `egrep "cpu MHz" /proc/cpuinfo | sort | uniq -c`
 
-### Check CPU core settings and values:    
-`cd /sys/devices/system/cpu/cpu{core_number}/cpufreq`
+### View CPU values per core:    
+`cd /sys/devices/system/cpu/cpu{core_number}/cpufreq`  
 
-CAT the Values to see min / max and performance modes etc:
+Example:  
+<pre><code>
+[localhost ~]$ cd /sys/devices/system/cpu/cpu1/cpufreq/
+[localhost cpufreq]$ cat base_frequency 
+1400000
+</code></pre>
+
+
 
 <pre>
 ├── affected_cpus  
