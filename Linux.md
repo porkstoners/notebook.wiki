@@ -16,7 +16,7 @@ Example:
 1400000
 </code>
 
-Example cpufreq defaults
+**Example cpufreq defaults**
 <pre>
 ├── affected_cpus  
 ├── base_frequency  
