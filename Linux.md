@@ -1,4 +1,4 @@
-#*  CPU / Processor  
+# CPU / Processor  
 
 ### Check the current frequency for all cpu cores:  
 `egrep "cpu MHz" /proc/cpuinfo | sort `
@@ -36,4 +36,4 @@ Example:
 └── scaling_setspeed  
 </pre>
 
-# * NETCAT
+# NETCAT
