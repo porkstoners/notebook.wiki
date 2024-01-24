@@ -7,17 +7,16 @@
 `egrep "cpu MHz" /proc/cpuinfo | sort | uniq -c`
 
 ### View CPU values per core:    
-`cd /sys/devices/system/cpu/cpu{core_number}/cpufreq`  
+`cd /sys/devices/system/cpu/cpu{core_number}/cpufreq`
 
-Example:  
+Example:
 <pre><code>
 [localhost ~]$ cd /sys/devices/system/cpu/cpu1/cpufreq/
 [localhost cpufreq]$ cat base_frequency 
 1400000
 </code></pre>
 
-
-
+Example cpufreq defaults
 <pre>
 ├── affected_cpus  
 ├── base_frequency  
