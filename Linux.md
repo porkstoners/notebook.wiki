@@ -16,7 +16,6 @@ Example:
 1400000
 </code>
 
-## NETCAT 
 
 *Example cpufreq defaults*
 <pre>
