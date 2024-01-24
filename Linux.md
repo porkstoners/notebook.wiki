@@ -7,8 +7,11 @@ Show only uniq values:
 `egrep "cpu MHz" /proc/cpuinfo | sort | uniq -c`
 
 Check CPU core settings and values
+
 `cd /sys/devices/system/cpu/cpu{core_number}/cpufreq`
+
 CAT the Values to see min / max and performance modes etc:
+
 `├── affected_cpus
 ├── base_frequency
 ├── cpuinfo_max_freq
