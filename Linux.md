@@ -12,7 +12,7 @@ Check CPU core settings and values
 
 CAT the Values to see min / max and performance modes etc:
 
-`
+<code>
 ├── affected_cpus  
 ├── base_frequency  
 ├── cpuinfo_max_freq  
@@ -28,4 +28,4 @@ CAT the Values to see min / max and performance modes etc:
 ├── scaling_max_freq  
 ├── scaling_min_freq  
 └── scaling_setspeed  
-`
+</code>
