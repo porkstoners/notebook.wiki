@@ -12,7 +12,7 @@ Check CPU core settings and values
 
 CAT the Values to see min / max and performance modes etc:
 
-`├── affected_cpus
+`├── affected_cpus\n
 ├── base_frequency
 ├── cpuinfo_max_freq
 ├── cpuinfo_min_freq
