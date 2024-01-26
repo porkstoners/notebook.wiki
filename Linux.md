@@ -80,8 +80,10 @@ If -e is in effect, the following sequences are recognized:
 
        \v     vertical tab
 
-You can output the echo to a file - here is an example of a basic table made with tabs and new-lines:  
-<code>root@main-pc:~# echo -e "Num\tName\nDoug\t10\nJim\t21\nSarah\t23\n" > /tmp/echo_test.txt
+You can output the echo to a file - here is an example of a basic table made with tabs and new-lines:
+
+<code>
+root@main-pc:~# echo -e "Num\tName\nDoug\t10\nJim\t21\nSarah\t23\n" > /tmp/echo_test.txt
 root@main-pc:~# cat /tmp/echo_test.txt
 Num     Name
 Doug    10
