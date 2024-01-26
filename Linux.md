@@ -39,7 +39,7 @@ cd /sys/devices/system/cpu/cpu1/cpufreq/ && cat base_frequency
 └── scaling_setspeed  
 </pre>
 
-**ECHO**
+# ECHO
 
 The echo command will display a line of text. You can use echo to display environment variables or text you  have typed.
 
