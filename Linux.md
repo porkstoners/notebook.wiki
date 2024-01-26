@@ -89,3 +89,25 @@ Jim     21
 Sarah   23
 ```
 
+# ENV - Command
+An environment variable tracks a system specific variable. An example of this would be 
+<pre>
+$SHELL - current shell 
+$HOSTNAME - Hostname of the host
+$UID - Uid for the current user
+</pre>
+
+You can get all the current exported environment variable by using the env command:
+* Exported variables are those with active values
+```bash
+root@main-pc:~# env
+SHELL=/bin/bash
+WSL2_GUI_APPS_ENABLED=1
+WSL_DISTRO_NAME=Ubuntu-20.04
+WT_SESSION=0aeb5a3a-c65b-4ba3-8914-02a211db5db7
+NAME=main-pc
+PWD=/root
+LOGNAME=root
+HOME=/root
+(..)
+```
