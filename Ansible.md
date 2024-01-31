@@ -1,4 +1,6 @@
-## Create a directory structure for ansible in bash ## 
+## Create a directory structure for Ansible in bash ##
+
+Bash script to create an Ansible directory structure in linux. It will prompt you for a project_root name.  
 
 ```bash
 #!/bin/bash
