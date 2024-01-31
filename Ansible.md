@@ -6,7 +6,9 @@ Bash script to create an Ansible directory structure in linux. It will prompt yo
 #!/bin/bash
 
 # Define the project root directory
-project_root="ansible_project"
+project_root="USER INPUT"
+read -p "Enter project directory: " project_root
+
 
 # Create the project root directory
 mkdir -p "$project_root"
@@ -48,4 +50,5 @@ touch "$project_root/ansible.cfg"
 
 # Display completion message
 echo "Ansible directory structure created successfully in $project_root."
+
 ```
