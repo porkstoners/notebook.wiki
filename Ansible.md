@@ -1,6 +1,6 @@
 ## Create a directory structure for ansible in bash ## 
 
-<code>
+```bash
 #!/bin/bash
 
 # Define the project root directory
@@ -46,4 +46,4 @@ touch "$project_root/ansible.cfg"
 
 # Display completion message
 echo "Ansible directory structure created successfully in $project_root."
-</code>
+```
