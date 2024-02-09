@@ -1,6 +1,6 @@
 ## CPU / Processor  
 
-### Check the current frequency for all cpu cores:  
+### - Check the current frequency for all cpu cores:  
 ```bash
 egrep "cpu MHz" /proc/cpuinfo | sort 
 ```
@@ -9,7 +9,7 @@ egrep "cpu MHz" /proc/cpuinfo | sort
 egrep "cpu MHz" /proc/cpuinfo | sort | uniq -c
 ```
 
-### View CPU values per core:    
+### - View CPU values per core:    
 ```bash
 cd /sys/devices/system/cpu/cpu{core_number}/cpufreq
 ```
