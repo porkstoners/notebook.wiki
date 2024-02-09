@@ -1,4 +1,4 @@
-# CPU / Processor  
+## CPU / Processor  
 
 ### Check the current frequency for all cpu cores:  
 ```bash
