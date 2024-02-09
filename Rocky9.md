@@ -1,4 +1,4 @@
-### Install Chrome on Rocky9 ###
+### - Install Chrome on Rocky9 ###
 
 Import Google signed GPG key
 ```
@@ -21,3 +21,31 @@ Install the package using the dnf local install
 ```
 sudo dnf localinstall google-chrome-stable_current_x86_64.rpm
 ```
+
+### - Install VSCode on Rocky9 ###
+
+Update your system
+```
+sudo dnf upgrade --refresh
+```
+Add the Microsoft GPG key (used to authenticate the packages):
+```
+sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+```
+Create vscode.repo file in /etc/yum.repos.d
+```
+sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'
+```
+Check for updates
+```
+dnf check-update
+```
+Install latest stable build via DNF
+```
+sudo dnf install code
+```
+Install insider build
+```
+sudo dnf install code-insiders
+```
+Run by either typing code in a terminal or via the desktop shortcut
