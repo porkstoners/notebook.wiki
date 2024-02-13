@@ -1,6 +1,8 @@
-## CPU / Processor  
+##
 
-### - Check the current frequency for all cpu cores:  
+### CPU / Processor  
+
+#### - Check the current frequency for all cpu cores:  
 ```bash
 egrep "cpu MHz" /proc/cpuinfo | sort 
 ```
@@ -9,7 +11,7 @@ egrep "cpu MHz" /proc/cpuinfo | sort
 egrep "cpu MHz" /proc/cpuinfo | sort | uniq -c
 ```
 
-### - View CPU values per core:    
+#### - View CPU values per core:    
 ```bash
 cd /sys/devices/system/cpu/cpu{core_number}/cpufreq
 ```
@@ -39,7 +41,7 @@ cd /sys/devices/system/cpu/cpu1/cpufreq/ && cat base_frequency
 └── scaling_setspeed  
 </pre>
 
-# ECHO
+#### ECHO
 
 The echo command will display a line of text. You can use echo to display environment variables or text you  have typed.
 
