@@ -6,4 +6,4 @@ A place to store all my useful commands and one liners. Hopefully if you are rea
 ...snip...    
 <a name="Test"/>
 ## Footer
-[_Footer.md](footer)
+[_Footer](footer)
