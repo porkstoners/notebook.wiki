@@ -1,3 +1,3 @@
 ### Table of Contents ### 
-[Ansible](ansible)
-[Nornir](nornir)
+* [Ansible](ansible)
+* [Nornir](nornir)
