@@ -2,7 +2,7 @@ A place to store all my useful commands and one liners. Hopefully if you are rea
 
 ##### Table of Contents  
 [Linux](Linux)  
-[Automation](Automation)  
+[Network Automation](Network_Automation)  
 ...snip...    
 <a name="Test"/>
 ## Footer
