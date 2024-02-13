@@ -5,4 +5,5 @@ A place to store all my useful commands and one liners. Hopefully if you are rea
 [Automation]()  
 ...snip...    
 <a name="Test"/>
-## Headers
+## Footer
+[_Footer.md](footer)
