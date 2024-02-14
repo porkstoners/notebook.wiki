@@ -12,8 +12,8 @@ Below are links to the nornir.tech site and useful plugin links.
 ### Documentation 
  - [Nornir.tech - Documentation](https://nornir.readthedocs.io/en/latest/)
  - [Nornir.tech - Plugins](https://nornir.tech/nornir/plugins/)
-  - [Nornir-scrapli](https://github.com/scrapli/nornir_scrapli)
-  - [Nornir-cli](https://github.com/timeforplanb123/nornir_cli)
+ 	- [Nornir-scrapli](https://github.com/scrapli/nornir_scrapli)
+  	- [Nornir-cli](https://github.com/timeforplanb123/nornir_cli)
 
 ### Getting Started 
 
