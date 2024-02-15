@@ -117,11 +117,11 @@ HOME=/root
 lshw lets you see details about hardware in your device, it defines hardware into classes 
 
   - Classes:
-   - System
-   - Bus
-   - Memory
-   - Network
-   - Storage
+  	- System
+  	- Bus
+  	- Memory
+  	- Network
+  	- Storage
 
 List all hardware
 
