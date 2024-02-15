@@ -116,8 +116,7 @@ HOME=/root
 
 lshw lets you see details about hardware in your device, it defines hardware into classes 
 
- Classes:
- - Example:
+  - Classes:
    - System
    - Bus
    - Memory
