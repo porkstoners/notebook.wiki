@@ -124,37 +124,31 @@ lshw lets you see details about hardware in your device, it defines hardware int
 	- Storage
 
  - List all hardware
-<code><bash>
+
 ```
 lshw
 ```
-</code></bash>
-
 
  - Choose output format for returned data
 	- json
 	- html
 	- xml
 
-``
+```
 lshw -json
 lshw -html
 lshw -xml
 ```
 
-Output an shorten version of the hardware list
+ -Output an shorten version of the hardware list
 
-<bash>
 ```
 lshw -short
 ```
-</bash>
 
-Show device Bus information:
+ - Show device Bus information:
 
-<bash>
 ```
 lshw -businfo
 ```
-</bash>
 
