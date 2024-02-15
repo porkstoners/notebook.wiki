@@ -124,11 +124,11 @@ lshw lets you see details about hardware in your device, it defines hardware int
 	- Storage
 
  - List all hardware
-<bash>
+<code><bash>
 ```
 lshw
 ```
-</bash>
+</code></bash>
 
 
  - Choose output format for returned data
