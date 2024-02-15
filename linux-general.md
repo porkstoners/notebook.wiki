@@ -111,3 +111,51 @@ LOGNAME=root
 HOME=/root
 (..)
 ```
+
+### lshw - List Hardware details
+
+lshw lets you see details about hardware in your device, it defines hardware into classes 
+
+ - Classes - Example:
+	- System
+	- Bus
+	- Memory
+	- Network
+	- Storage
+
+ - List all hardware
+<bash>
+```
+lshw
+</bash>
+
+ - Choose output format for returned data
+	- json
+<bash>
+```
+lshw -json
+```
+</bash>
+	- html
+<bash>
+```
+lshw -html
+```
+</bash>
+
+
+Output an shorten version of the hardware list
+
+<bash>
+```
+lshw -short
+```
+</bash>
+
+Show device Bus information:
+</bash>
+```
+lshw -businfo
+```
+<bash>
+
