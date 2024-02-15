@@ -112,7 +112,9 @@ HOME=/root
 (..)
 ```
 
-### lshw - List Hardware details
+###  Hardware 
+
+#### LSHW 
 
 lshw lets you see details about hardware in your device, it defines hardware into classes 
 
