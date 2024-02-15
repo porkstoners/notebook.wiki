@@ -116,23 +116,23 @@ HOME=/root
 
 lshw lets you see details about hardware in your device, it defines hardware into classes 
 
- - Classes - Example:
-	- System
-	- Bus
-	- Memory
-	- Network
-	- Storage
+ Classes - Example:
+ - System
+ - Bus
+ - Memory
+ - Network
+- Storage
 
- - List all hardware
+List all hardware
 
 ```
 lshw
 ```
 
- - Choose output format for returned data
-	- json
-	- html
-	- xml
+Choose output format for returned data
+ - json
+ - html
+ - xml
 
 ```
 lshw -json
@@ -140,7 +140,7 @@ lshw -html
 lshw -xml
 ```
 
- -Output an shorten version of the hardware list
+Output an shorten version of the hardware list
 
 ```
 lshw -short
