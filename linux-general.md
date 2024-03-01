@@ -1,4 +1,58 @@
-## CPU / Processor  
+# Table of Contents
+[Hardware](https://github.com/porkstoners/notebook/wiki/linux-general#cpu--processor)
+
+[Text](link)
+
+[Text](link)
+
+[Text](link)
+
+
+###  Hardware 
+
+##### LSHW 
+
+lshw lets you see details about hardware in your device, it defines hardware into classes 
+
+  - Classes:
+  	- System
+  	- Bus
+  	- Memory
+  	- Network
+  	- Storage
+
+List all hardware
+
+```
+lshw
+```
+
+Choose output format for returned data
+ - json
+ - html
+ - xml
+
+```
+lshw -json
+lshw -html
+lshw -xml
+```
+
+Output an shorten version of the hardware list
+
+```
+lshw -short
+```
+
+ - Show device Bus information:
+
+```
+lshw -businfo
+```
+
+#### CPU
+
+Check stats about your CPU   
 
 ### - Check the current frequency for all cpu cores:  
 ```bash
@@ -111,46 +165,3 @@ LOGNAME=root
 HOME=/root
 (..)
 ```
-
-###  Hardware 
-
-##### LSHW 
-
-lshw lets you see details about hardware in your device, it defines hardware into classes 
-
-  - Classes:
-  	- System
-  	- Bus
-  	- Memory
-  	- Network
-  	- Storage
-
-List all hardware
-
-```
-lshw
-```
-
-Choose output format for returned data
- - json
- - html
- - xml
-
-```
-lshw -json
-lshw -html
-lshw -xml
-```
-
-Output an shorten version of the hardware list
-
-```
-lshw -short
-```
-
- - Show device Bus information:
-
-```
-lshw -businfo
-```
-
