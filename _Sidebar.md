@@ -5,3 +5,5 @@
 * [Network Automation](./network-automation)
   * [Nornir](./nornir)
   * [Ansible](./ansible-net)
+* [AWS](./aws)
+  * [aws-cli](./aws-cli)
