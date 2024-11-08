@@ -1,0 +1,7 @@
+## configure AAA auth on arista EOS ##
+
+```
+aaa authentication login default group radius local
+aaa authorization exec default group radius local
+radius-server host 172.20.20.1 auth-port 1812 acct-port 1813 key admin
+```
